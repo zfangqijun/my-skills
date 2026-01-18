@@ -1,0 +1,11 @@
+{
+  "name": "my-skills",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@types/bun": "latest",
+    "@tsconfig/bun": "^1.0.10",
+    "sharp": "^0.34.5",
+    "typescript": "^5.9.3"
+  }
+}
